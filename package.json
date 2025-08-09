@@ -1,0 +1,34 @@
+{
+  "name": "interactive-globe-for-kids",
+  "version": "1.0.0",
+  "description": "An educational, interactive globe web application designed for children to learn about different countries",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "build": "echo 'No build process required for static site'",
+    "test": "echo 'Opening application in browser' && start index.html"
+  },
+  "keywords": [
+    "education",
+    "geography",
+    "kids",
+    "interactive",
+    "globe",
+    "countries",
+    "learning"
+  ],
+  "author": "Interactive Globe Team",
+  "license": "MIT",
+  "homepage": ".",
+  "repository": {
+    "type": "git",
+    "url": "."
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "devDependencies": {
+    "serve": "^14.0.0"
+  }
+}
